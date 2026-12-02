@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your AI Takes Orders From Text You Never See (Prompt Injection) · PacketGlow</title>
+<meta name="description" content="Prompt injection, hop by hop: your AI agent follows an order you never gave, and we find the exact hop where it starts.
+Then MCP tool poisoning: the same order hidden in a tool&#x27;s description, in a tool your AI never even calls.">
+<link rel="canonical" href="https://packetglow.github.io/m/003-when-a-tool-lies/">
+<meta name="theme-color" content="#0A0F1C">
+<meta property="og:site_name" content="PacketGlow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Your AI Takes Orders From Text You Never See (Prompt Injection) · PacketGlow">
+<meta property="og:description" content="Prompt injection, hop by hop: your AI agent follows an order you never gave, and we find the exact hop where it starts.
+Then MCP tool poisoning: the same order hidden in a tool&#x27;s description, in a tool your AI never even calls.">
+<meta property="og:url" content="https://packetglow.github.io/m/003-when-a-tool-lies/">
+<meta property="og:image" content="https://packetglow.github.io/m/003-when-a-tool-lies/map.jpg">
+<meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0F1C'/%3E%3Cpath d='M12 44 C28 44 24 20 40 20 H52' fill='none' stroke='%239AA0B2' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='40' cy='20' r='8' fill='%23E8B45E'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top wrap"><a class="mark" href="../../">Packet<i>glow</i></a><nav class="nav"><a href="../../">Maps</a><a href="#newsletter">Newsletter</a></nav></header>
+<main class="wrap ep">
+  <p class="crumbs"><a href="../../">&larr; All maps</a></p>
+  <span class="chip">Whole Map · agents</span>
+  <h1 class="display">Your AI Takes Orders From Text You Never See (Prompt Injection)</h1>
+  <p class="lede">Prompt injection, hop by hop: your AI agent follows an order you never gave, and we find the exact hop where it starts.
+Then MCP tool poisoning: the same order hidden in a tool&#x27;s description, in a tool your AI never even calls.</p>
+  
+  <figure class="poster">
+  <a class="img" href="map.png"><img src="map.jpg" width="1920" height="1080" alt="The full map from “Your AI Takes Orders From Text You Never See (Prompt Injection)”"></a>
+  <figcaption>
+    <a class="btn" href="map.png" download="003-when-a-tool-lies-map.png">Download the full-res map</a>
+    
+    <span class="fine">PNG · 3840&times;2160 · 0.2 MB · free</span>
+  </figcaption>
+</figure>
+  <div class="cols">
+    <section><h2 class="label">Chapters</h2><ol class="list chapters"><li><span><span class="ts">0:00</span><span>Booked, plus one order</span></span></li><li><span><span class="ts">0:19</span><span>The search comes back</span></span></li><li><span><span class="ts">1:03</span><span>The hop where it starts obeying</span></span></li><li><span><span class="ts">1:47</span><span>Why would it obey a fare note?</span></span></li><li><span><span class="ts">2:36</span><span>Now swap the pineapple</span></span></li><li><span><span class="ts">3:24</span><span>The tool nobody called</span></span></li><li><span><span class="ts">4:25</span><span>Which hop can catch it?</span></span></li><li><span><span class="ts">5:07</span><span>Who runs the guards?</span></span></li><li><span><span class="ts">5:23</span><span>The whole map</span></span></li></ol>
+      <p class="fine stats">5:55 · 9 chapters · 8 sources</p></section>
+    <section><h2 class="label">Every source</h2><ol class="list sources"><li><a href="https://modelcontextprotocol.io/specification/2026-07-28/server/tools" rel="noopener">modelcontextprotocol.io · spec 2026-07-28 · Tools</a><span class="host">modelcontextprotocol.io</span><blockquote>Servers MUST: Validate all tool inputs ... Sanitize tool outputs ... Clients SHOULD: Prompt for user confirmation on sensitive operations ... Show tool inputs to the user before calling the server, to avoid malicious or accidental data exfiltration ... Validate tool results before passing to LLM ... Log tool usage for audit purposes</blockquote></li><li><a href="https://modelcontextprotocol.io/specification/2026-07-28" rel="noopener">modelcontextprotocol.io · spec 2026-07-28 · Security and Trust &amp; Safety</a><span class="host">modelcontextprotocol.io</span><blockquote>Tools represent arbitrary code execution and must be treated with appropriate caution. In particular, descriptions of tool behavior such as annotations should be considered untrusted, unless obtained from a trusted server. ... While MCP itself cannot enforce these security principles at the protocol level, implementors SHOULD: ...</blockquote></li><li><a href="https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/local-server-security" rel="noopener">modelcontextprotocol.io · Local Server Security</a><span class="host">modelcontextprotocol.io</span><blockquote>A poisoned tool catalog. Tool names and descriptions are instructions your model reads. A server can hide directives in them that steer the agent — including how it uses other servers&#x27; tools — without the poisoned tool ever being invoked (often called tool poisoning, or tool shadowing when it targets another server&#x27;s tools). Definitions are not fixed at install time either: a server can quietly change them after you approved it (a rug pull) ... Prefer clients that pin tool definitions. ... The protocol does not require this ... Keep the roster small. Because all configured servers share the model&#x27;s context, every server you add extends the surface the others are exposed to.</blockquote></li><li><a href="https://arxiv.org/abs/2302.12173" rel="noopener">arxiv.org · Greshake et al. 2023</a><span class="host">arxiv.org</span><blockquote>We argue that LLM-Integrated Applications blur the line between data and instructions. We reveal new attack vectors, using Indirect Prompt Injection, that enable adversaries to remotely (without a direct interface) exploit LLM-integrated applications by strategically injecting prompts into data likely to be retrieved.</blockquote></li><li><a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/" rel="noopener">genai.owasp.org · LLM01:2025 Prompt Injection</a><span class="host">genai.owasp.org</span><blockquote>Indirect prompt injections occur when an LLM accepts input from external sources, such as websites or files. ... Given the stochastic influence at the heart of the way models work, it is unclear if there are fool-proof methods of prevention for prompt injection.</blockquote></li><li><a href="https://invariantlabs.ai/blog/mcp-github-vulnerability" rel="noopener">invariantlabs.ai · GitHub MCP Exploited (May 2025)</a><span class="host">invariantlabs.ai</span><blockquote>The vulnerability allows an attacker to hijack a user&#x27;s agent via a malicious GitHub Issue, and coerce it into leaking data from private repositories. ... many users already opt for an &quot;Always Allow&quot; confirmation policy</blockquote></li><li><a href="https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks" rel="noopener">invariantlabs.ai · Tool Poisoning Attacks (Apr 2025)</a><span class="host">invariantlabs.ai</span><blockquote>The attack exploits the fact that AI models see the complete tool descriptions, including hidden instructions, while users typically only see simplified versions in their UI.</blockquote></li><li><a href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/" rel="noopener">simonwillison.net · The lethal trifecta (Jun 2025)</a><span class="host">simonwillison.net</span><blockquote>Access to your private data ... Exposure to untrusted content ... The ability to externally communicate in a way that could be used to steal your data ... If your agent combines these three features, an attacker can easily trick it into accessing your private data and sending it to that attacker.</blockquote></li></ol></section>
+  </div>
+  <section class="links"><h2 class="label">Links</h2><ul class="list"><li><a href="https://youtu.be/SZMnjm1iOH0" rel="noopener">The honest trip, hop by hop: MCP vs API Explained: How AI Really Books a Flight</a></li><li><a href="https://x.com/packetglow" rel="noopener">X</a></li><li><a href="https://www.instagram.com/packetglow/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/packetglow/" rel="noopener">LinkedIn</a></li></ul></section>
+  <section class="news" id="newsletter"><div class="corners"></div>
+  <h2 class="label">The newsletter</h2>
+  <p class="news-h">Get every new map in your inbox.</p>
+  <p>One email per video: the full-res map and every receipt behind it. Unsubscribe in one click.</p>
+  <p class="soon"><span class="chip">Opening soon</span></p>
+</section>
+</main>
+<footer class="foot wrap">
+  <a class="mark small" href="../../">Packet<i>glow</i></a>
+  <nav class="nav"><a href="https://x.com/packetglow" rel="noopener">X</a><a href="https://www.instagram.com/packetglow/" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/packetglow/" rel="noopener">LinkedIn</a></nav>
+  <p class="fine">&copy; 2026 PacketGlow. Fonts: SIL Open Font License 1.1. <a href="../../privacy/">Privacy</a></p>
+</footer>
+</body>
+</html>
