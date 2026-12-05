@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How AI Agents Actually Work: One Real Bug Fix, Mapped · PacketGlow</title>
+<meta name="description" content="AI agents explained on one real, logged run: we gave an agent three words, Fix issue #7, on a toy shop we built, and mapped every trip it took round the loop. When your agent says &quot;fixed&quot;, did it run the tests?">
+<link rel="canonical" href="https://packetglow.github.io/m/004-agents-mapped/">
+<meta name="theme-color" content="#0A0F1C">
+<meta property="og:site_name" content="PacketGlow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How AI Agents Actually Work: One Real Bug Fix, Mapped · PacketGlow">
+<meta property="og:description" content="AI agents explained on one real, logged run: we gave an agent three words, Fix issue #7, on a toy shop we built, and mapped every trip it took round the loop. When your agent says &quot;fixed&quot;, did it run the tests?">
+<meta property="og:url" content="https://packetglow.github.io/m/004-agents-mapped/">
+<meta property="og:image" content="https://packetglow.github.io/m/004-agents-mapped/map.jpg">
+<meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0F1C'/%3E%3Cpath d='M12 44 C28 44 24 20 40 20 H52' fill='none' stroke='%239AA0B2' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='40' cy='20' r='8' fill='%23E8B45E'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top wrap"><a class="mark" href="../../">Packet<i>glow</i></a><nav class="nav"><a href="../../">Maps</a><a href="#newsletter">Newsletter</a></nav></header>
+<main class="wrap ep">
+  <p class="crumbs"><a href="../../">&larr; All maps</a></p>
+  <span class="chip">Whole Map · agents</span>
+  <h1 class="display">How AI Agents Actually Work: One Real Bug Fix, Mapped</h1>
+  <p class="lede">AI agents explained on one real, logged run: we gave an agent three words, Fix issue #7, on a toy shop we built, and mapped every trip it took round the loop. When your agent says &quot;fixed&quot;, did it run the tests?</p>
+  
+  <figure class="poster">
+  <a class="img" href="map.png"><img src="map.jpg" width="1920" height="1080" alt="The full map from “How AI Agents Actually Work: One Real Bug Fix, Mapped”"></a>
+  <figcaption>
+    <a class="btn" href="map.png" download="004-agents-mapped-map.png">Download the full-res map</a>
+    
+    <span class="fine">PNG · 3840&times;2160 · 0.4 MB · free</span>
+  </figcaption>
+</figure>
+  <div class="cols">
+    <section><h2 class="label">Chapters</h2><ol class="list chapters"><li><span><span class="ts">0:00</span><span>Just a loop?</span></span></li><li><span><span class="ts">0:33</span><span>Five trips, one fix</span></span></li><li><span><span class="ts">1:53</span><span>Who ran the tests?</span></span></li><li><span><span class="ts">2:45</span><span>10,350 tokens, zero files</span></span></li><li><span><span class="ts">3:44</span><span>Trip one went over MCP</span></span></li><li><span><span class="ts">4:13</span><span>One missing line</span></span></li><li><span><span class="ts">5:30</span><span>Fixed, but was it right?</span></span></li><li><span><span class="ts">6:20</span><span>Three stayed off</span></span></li><li><span><span class="ts">7:32</span><span>The whole map</span></span></li></ol>
+      <p class="fine stats">8:15 · 9 chapters · 12 sources</p></section>
+    <section><h2 class="label">Every source</h2><ol class="list sources"><li><a href="https://www.anthropic.com/research/building-effective-agents" rel="noopener">anthropic.com · Building effective agents</a><span class="host">anthropic.com</span><blockquote>They are typically just LLMs using tools based on environmental feedback in a loop.</blockquote></li><li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview" rel="noopener">platform.claude.com · Tool use overview</a><span class="host">platform.claude.com</span><blockquote>Claude responds with `stop_reason: &quot;tool_use&quot;` and one or more `tool_use` blocks. Your code runs the operation and sends back a `tool_result`.</blockquote></li><li><a href="https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk" rel="noopener">claude.com · Building agents with the Claude Agent SDK</a><span class="host">claude.com</span><blockquote>In Claude Code, Claude often operates in a specific feedback loop: gather context -&gt; take action -&gt; verify work -&gt; repeat. ... the agent harness that powers Claude Code (the Claude Code SDK) can power many other types of agents, too.</blockquote></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" rel="noopener">platform.claude.com · Context windows</a><span class="host">platform.claude.com</span><blockquote>Everything in the request counts toward the context window: the system prompt, every message in messages (including tool results, images, and documents), and your tool definitions. ... The context window (up to 1M tokens, depending on the model) ... As token count grows, accuracy and recall degrade, a phenomenon known as context rot. ... These models have a 1M-token context window: ... Claude Sonnet 5.5, Claude Sonnet 5, and Claude Sonnet 4.6</blockquote></li><li><a href="https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture" rel="noopener">modelcontextprotocol.io · Architecture</a><span class="host">modelcontextprotocol.io</span><blockquote>a client can list the available tools (`tools/list`), provide them to a model, and execute the ones that the model calls (`tools/call`). This design allows listings to be dynamic.</blockquote></li><li><a href="https://code.claude.com/docs/en/permission-modes" rel="noopener">code.claude.com · Permission modes</a><span class="host">code.claude.com</span><blockquote>`claude -p` and Agent SDK runs with no permission mode set start in Manual mode. ... Calls needing approval are denied unless you approve them with an allow rule, hook, `canUseTool` callback, or `--permission-prompt-tool`.</blockquote></li><li><a href="https://code.claude.com/docs/en/best-practices" rel="noopener">code.claude.com · Best practices</a><span class="host">code.claude.com</span><blockquote>Claude stops when the work looks done. If it has nothing to run that tells it whether the work actually *is* done, &quot;looks done&quot; is all it has to go on. In practice that makes you the test suite</blockquote></li><li><a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents" rel="noopener">anthropic.com · Demystifying evals for AI agents</a><span class="host">anthropic.com</span><blockquote>Each attempt at a task is a trial. ... pass^k measures the probability that all k trials succeed. ... SWE-bench Verified ... grades solutions by running the test suite</blockquote></li><li><a href="https://code.claude.com/docs/en/sandboxing" rel="noopener">code.claude.com · Sandboxing</a><span class="host">code.claude.com</span><blockquote>The sandbox is off by default.</blockquote></li><li><a href="https://www.anthropic.com/research/claude-code-sandboxing" rel="noopener">anthropic.com · Claude Code sandboxing</a><span class="host">anthropic.com</span><blockquote>effective sandboxing requires both filesystem and network isolation. Without network isolation, a compromised agent could exfiltrate sensitive files like SSH keys ... In our internal usage, we&#x27;ve found that sandboxing safely reduces permission prompts by 84%.</blockquote></li><li><a href="https://code.claude.com/docs/en/memory" rel="noopener">code.claude.com · Memory</a><span class="host">code.claude.com</span><blockquote>Each Claude Code session begins with a fresh context window. CLAUDE.md files and auto memory carry knowledge across sessions: ... Claude treats CLAUDE.md files and auto memory as context. They aren&#x27;t enforced configuration. To block an action regardless of what Claude decides, use a PreToolUse hook instead.</blockquote></li><li><a href="https://code.claude.com/docs/en/sub-agents" rel="noopener">code.claude.com · Subagents</a><span class="host">code.claude.com</span><blockquote>Each subagent runs in its own context window with a custom system prompt, specific tool access, and your permission rules. ... Claude Code includes built-in subagents that Claude automatically uses when appropriate. ... A fast agent optimized for searching and analyzing codebases.</blockquote></li></ol></section>
+  </div>
+  <section class="links"><h2 class="label">Links</h2><ul class="list"><li><a href="https://x.com/packetglow" rel="noopener">X</a></li><li><a href="https://www.instagram.com/packetglow/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/packetglow/" rel="noopener">LinkedIn</a></li></ul></section>
+  <section class="news" id="newsletter"><div class="corners"></div>
+  <h2 class="label">The newsletter</h2>
+  <p class="news-h">Get every new map in your inbox.</p>
+  <p>One email per video: the full-res map and every receipt behind it. Unsubscribe in one click.</p>
+  <p class="soon"><span class="chip">Opening soon</span></p>
+</section>
+</main>
+<footer class="foot wrap">
+  <a class="mark small" href="../../">Packet<i>glow</i></a>
+  <nav class="nav"><a href="https://x.com/packetglow" rel="noopener">X</a><a href="https://www.instagram.com/packetglow/" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/packetglow/" rel="noopener">LinkedIn</a></nav>
+  <p class="fine">&copy; 2026 PacketGlow. Fonts: SIL Open Font License 1.1. <a href="../../privacy/">Privacy</a></p>
+</footer>
+</body>
+</html>
